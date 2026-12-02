@@ -600,6 +600,7 @@ Verify:
 ```bash
 node -v
 npm -v
+```
 
 Expected output should show something like:
 
